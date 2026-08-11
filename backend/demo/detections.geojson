@@ -1,0 +1,218 @@
+{
+  "type": "FeatureCollection",
+  "aoi": {
+    "name": "Vadodara Urban Zone",
+    "center": [22.3072, 73.1812],
+    "area_km2": 12.8,
+    "acquisition_date": "08 Aug 2026",
+    "source": "Sentinel-2 MSI"
+  },
+  "statistics": {
+    "area_scanned_km2": 12.8,
+    "total_detections": 153,
+    "buildings": 124,
+    "roads": 18,
+    "infrastructure": 7,
+    "construction": 4,
+    "avg_confidence": 0.912,
+    "processing_time_s": 4.12
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "DET-2048",
+      "properties": {
+        "id": "DET-2048",
+        "class": "building",
+        "name": "Commercial Complex / Built-Up Structure",
+        "confidence": 0.942,
+        "confidence_pct": "94.2%",
+        "area_m2": 3420,
+        "coordinates": [22.3078, 73.1815],
+        "source": "Sentinel-2",
+        "acquisition_date": "08 Aug 2026",
+        "model": "SegFormer-B2"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [73.1808, 22.3072],
+            [73.1822, 22.3072],
+            [73.1822, 22.3084],
+            [73.1808, 22.3084],
+            [73.1808, 22.3072]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DET-2047",
+      "properties": {
+        "id": "DET-2047",
+        "class": "road",
+        "name": "State Highway Connecting Segment",
+        "confidence": 0.895,
+        "confidence_pct": "89.5%",
+        "area_m2": 14500,
+        "coordinates": [22.3090, 73.1840],
+        "source": "Sentinel-2",
+        "acquisition_date": "08 Aug 2026",
+        "model": "SegFormer-B2"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [73.1780, 22.3088],
+            [73.1890, 22.3092],
+            [73.1890, 22.3096],
+            [73.1780, 22.3092],
+            [73.1780, 22.3088]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DET-2046",
+      "properties": {
+        "id": "DET-2046",
+        "class": "infrastructure",
+        "name": "Industrial Logistics Substation",
+        "confidence": 0.961,
+        "confidence_pct": "96.1%",
+        "area_m2": 18200,
+        "coordinates": [22.3045, 73.1765],
+        "source": "Sentinel-2",
+        "acquisition_date": "08 Aug 2026",
+        "model": "SegFormer-B2"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [73.1745, 22.3035],
+            [73.1785, 22.3035],
+            [73.1785, 22.3055],
+            [73.1745, 22.3055],
+            [73.1745, 22.3035]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DET-2045",
+      "properties": {
+        "id": "DET-2045",
+        "class": "construction",
+        "name": "Newly Cleared Development Site",
+        "confidence": 0.938,
+        "confidence_pct": "93.8%",
+        "area_m2": 8420,
+        "coordinates": [22.3120, 73.1870],
+        "source": "Sentinel-2",
+        "acquisition_date": "08 Aug 2026",
+        "model": "SegFormer-B2"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [73.1855, 22.3110],
+            [73.1885, 22.3110],
+            [73.1885, 22.3130],
+            [73.1855, 22.3130],
+            [73.1855, 22.3110]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DET-2044",
+      "properties": {
+        "id": "DET-2044",
+        "class": "building",
+        "name": "Residential Housing Cluster North",
+        "confidence": 0.915,
+        "confidence_pct": "91.5%",
+        "area_m2": 6200,
+        "coordinates": [22.3105, 73.1790],
+        "source": "Sentinel-2",
+        "acquisition_date": "08 Aug 2026",
+        "model": "SegFormer-B2"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [73.1775, 22.3098],
+            [73.1805, 22.3098],
+            [73.1805, 22.3112],
+            [73.1775, 22.3112],
+            [73.1775, 22.3098]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DET-2043",
+      "properties": {
+        "id": "DET-2043",
+        "class": "building",
+        "name": "IT Park Block A",
+        "confidence": 0.954,
+        "confidence_pct": "95.4%",
+        "area_m2": 9100,
+        "coordinates": [22.3020, 73.1850],
+        "source": "Sentinel-2",
+        "acquisition_date": "08 Aug 2026",
+        "model": "SegFormer-B2"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [73.1835, 22.3010],
+            [73.1865, 22.3010],
+            [73.1865, 22.3030],
+            [73.1835, 22.3030],
+            [73.1835, 22.3010]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DET-2042",
+      "properties": {
+        "id": "DET-2042",
+        "class": "construction",
+        "name": "Substation Ground Expansion",
+        "confidence": 0.887,
+        "confidence_pct": "88.7%",
+        "area_m2": 4900,
+        "coordinates": [22.3005, 73.1740],
+        "source": "Sentinel-2",
+        "acquisition_date": "08 Aug 2026",
+        "model": "SegFormer-B2"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [73.1728, 22.2995],
+            [73.1752, 22.2995],
+            [73.1752, 22.3015],
+            [73.1728, 22.3015],
+            [73.1728, 22.2995]
+          ]
+        ]
+      }
+    }
+  ]
+}

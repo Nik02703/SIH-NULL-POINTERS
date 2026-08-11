@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Production builds
+dist/
+build/
+
+# IDE & OS
+.DS_Store
+.vscode/
+.idea/
+
+# Debug output rasters
+backend/debug/*
+!backend/debug/.gitkeep
+
+# Force include backend/.env as requested
+!backend/.env
